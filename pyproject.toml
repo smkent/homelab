@@ -55,7 +55,7 @@ dev = [
   "pytest-xdist>=3",
   "pytest>=9,<9.2",
   "ruff>=0.17",
-  "syrupy>=5",
+  "syrupy>=7",
   "ty>=0.0.84",
 ]
 
@@ -64,7 +64,7 @@ commit = false
 tag = true
 tag_name = "v{new_version}"
 tag_message = ""
-push = true
+push_tag = true
 
 [tool.hatch.build.targets.sdist]
 include = ["/homelab", "/tests", "*.md", "COPYING"]
@@ -140,6 +140,7 @@ cache-keys = [
   { git = { commit = true, tags = true } },
 ]
 default-groups = ["dev"]
+exclude-newer = "P1W"
 
 [tool.uv-dynamic-versioning]
 pattern = "default-unprefixed"

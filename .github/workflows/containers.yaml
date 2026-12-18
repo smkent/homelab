@@ -44,7 +44,7 @@ jobs:
             base_ref="${{ github.event.pull_request.base.sha }}"
             head_ref="${{ github.event.pull_request.head.sha }}"
           fi
-          if git diff --diff-filter=d --name-only "${base_ref}" "${head_ref}" | grep -q "^\.github/workflows"; then
+          if grep -q "^\.github/workflows" < <(git diff --diff-filter=d --name-only "${base_ref}" "${head_ref}"); then
             changed_dirs="$(git ls-files | { grep "^compose/images/.*/Dockerfile$" || true; } | sort -u)"
           else
             changed_dirs="$(git diff --diff-filter=d --name-only "${base_ref}" "${head_ref}" | { grep "^compose/images/.*/Dockerfile$" || true; } | sort -u)"

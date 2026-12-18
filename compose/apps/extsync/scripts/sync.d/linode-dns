@@ -33,4 +33,4 @@ echo "${domains_json:?}" | jq -r '.[] | "\(.domain) \(.id)"' | while read -r dom
         > "${td:?}/${domain:?}.zone"
 done
 
-cp -rvf "${td:?}/." "${SYNC_DEST:?}"
+cp -Rvf "${td:?}/." "${SYNC_DEST:?}"

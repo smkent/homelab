@@ -4,7 +4,7 @@ set -ex
 
 sleep 0.2
 
-cp -rafv /etc/cups/. /data/cups
+cp -Rafv /etc/cups/. /data/cups
 
 mkdir -vp /data/cups/spool
 chown -c root:lp /data/cups/spool
