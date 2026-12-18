@@ -31,7 +31,7 @@ dependencies = [
   "gnupg",
   "passlib",
   "ruamel-yaml>=0.19.1,<0.20.0",
-  "typer>=0.28,<0.29.0",
+  "typer>=0.29,<0.30",
   "mitogen>=0.3.39,<0.4.0",
 ]
 
@@ -53,7 +53,7 @@ dev = [
   "pytest-cov>=7",
   "pytest-sugar>=1",
   "pytest-xdist>=3",
-  "pytest>=9,<9.2",
+  "pytest>=9,<9.3",
   "ruff>=0.17",
   "syrupy>=7",
   "ty>=0.0.84",
