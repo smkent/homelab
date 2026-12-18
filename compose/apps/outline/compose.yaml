@@ -8,7 +8,7 @@ networks:
 
 services:
   outline:
-    image: outlinewiki/outline:1.12
+    image: outlinewiki/outline:1.13
     depends_on:
       db:
         condition: service_healthy
