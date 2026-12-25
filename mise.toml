@@ -12,7 +12,7 @@ postinstall = [
 
 [tools]
 betterleaks = "1"
-jactionlint = "2"
+arbitre = "3.0.0"
 "pipx:copier" = "latest"
 "pipx:linode-cli" = "latest"
 "pipx:s3cmd" = "latest"
