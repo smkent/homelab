@@ -37,7 +37,7 @@ services:
       - ../../volumes/${COMPOSE_PROJECT_NAME}/mealie:/app/data/
 
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       - POSTGRES_USER=mealie
       - POSTGRES_PASSWORD=mealie
