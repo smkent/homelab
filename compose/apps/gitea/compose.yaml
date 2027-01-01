@@ -28,7 +28,7 @@ services:
       - ../../volumes/${COMPOSE_PROJECT_NAME}/gitea:/data
 
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       - POSTGRES_USER=gitea
       - POSTGRES_PASSWORD=gitea

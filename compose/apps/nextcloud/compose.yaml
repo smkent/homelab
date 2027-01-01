@@ -33,7 +33,7 @@ services:
       - ../../volumes/${COMPOSE_PROJECT_NAME}/nextcloud:/var/www/html
 
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       - POSTGRES_USER=nextcloud
       - POSTGRES_PASSWORD=nextcloud

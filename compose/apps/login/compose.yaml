@@ -89,7 +89,7 @@ services:
       - ../../volumes/${COMPOSE_PROJECT_NAME}/lldap:/data
 
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_USER: admin
       POSTGRES_PASSWORD: admin
